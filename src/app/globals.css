@@ -2224,3 +2224,32 @@ button:hover:not(:disabled) {
 .theme-sage.kind-profiles .student-1 .student-top {
   flex-direction: row-reverse;
 }
+@media (max-height: 800px) and (min-width: 761px) {
+  .reader-heading {
+    padding: 10px 20px 0;
+    line-height: 1;
+  }
+  .reader-heading .edition {
+    display: none;
+  }
+  .reader-heading > p {
+    margin-top: 0;
+    font-size: 16px;
+    line-height: 1.2;
+  }
+  .reader-heading em {
+    font-size: 22px;
+    line-height: 1.1;
+  }
+  .reader-heading-note {
+    top: 12px;
+    font-size: 18px;
+  }
+  .gesture-hint {
+    display: none;
+  }
+  .viewer-footer {
+    padding-top: 7px;
+    padding-bottom: 10px;
+  }
+}

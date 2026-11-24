@@ -212,7 +212,10 @@ export default function YearbookViewer() {
         setToast('Focused reading is available on this browser.');
       }
     } catch {
-      setToast('Fullscreen is unavailable. Try focused reading.');
+      setFocusPage(current);
+      setFocusZoom(1);
+      setModal('focus');
+      setToast('Your browser uses focused reading instead of fullscreen.');
     }
   };
   const setAnswer = useCallback((key: keyof Answers, value: string) => {
